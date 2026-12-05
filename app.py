@@ -76,7 +76,7 @@ def get_kmeans_full(_agg_df) -> KMeansFullResult:
     return run_kmeans_full(_agg_df, random_state=42)
 
 
-@st.cache_resource(show_spinner="Melatih pipeline bebas data leakage (K-Means + Naïve Bayes + XGBoost)...")
+@st.cache_resource(max_entries=3, show_spinner="Melatih pipeline bebas data leakage (K-Means + Naïve Bayes + XGBoost)...")
 def get_classification_pipeline(
     _agg_df,
     test_size: float,

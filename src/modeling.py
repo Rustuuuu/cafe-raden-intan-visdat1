@@ -349,6 +349,7 @@ def run_classification_pipeline(
         colsample_bytree=0.9,
         random_state=random_state,
         eval_metric="mlogloss",
+        n_jobs=1,
     )
     xgb_model.fit(X_train_ohe, y_train)
     xgb_pred = xgb_model.predict(X_test_ohe)
